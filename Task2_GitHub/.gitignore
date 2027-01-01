@@ -1,0 +1,11 @@
+.venv/
+.venv-check/
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.DS_Store
+Thumbs.db
+task2/mjmodel.xml
+task2/screenshot_failure.png
+task2/screenshot_success.png
