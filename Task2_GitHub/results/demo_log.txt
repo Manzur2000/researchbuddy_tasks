@@ -1,0 +1,20 @@
+MUJOCO GRASP DEMONSTRATION LOG
+
+SUCCESSFUL GRASP
+Position: x=0.000, y=0.000
+Initial height: 0.0249
+Final height: 0.2010
+Minimum hold height: 0.2010
+Closing contacts: (True, True)
+Holding contacts: (True, True)
+Success: True
+-----------------------------
+FAILED OFF-CENTRE GRASP
+Position: x=0.075, y=0.000
+Initial height: 0.0249
+Final height: 0.0249
+Minimum hold height: 0.0249
+Closing contacts: (False, False)
+Holding contacts: (False, False)
+Success: False
+-----------------------------
